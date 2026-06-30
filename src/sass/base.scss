@@ -1,0 +1,310 @@
+// Base styling
+$bodypadding: 1vw;
+
+body {
+    //padding: $bodypadding;
+    //background: {
+    //    color: rgb(255, 190, 70);
+    //    image: url(../img/white-paper-texture-by-kues1-freepik.jpg);
+    //    size: cover;
+    //    position: center top;
+    //}
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+footer {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100vw;
+    background-color: #000;
+    color: #fff;
+    padding: {
+        left: 1em;
+        right: 2em;
+        bottom: 1em;
+        top: 1em;
+    }
+    font-size: 0.8em;
+
+    a {
+        color: rgb(255, 255, 255);
+        text: {
+            align: center;         // => text-align
+            decoration: none;
+            //transform: lowercase;
+        }
+        font-size: 1em;
+    }
+}
+
+.credits {
+    position: fixed;
+    left: 0;
+    bottom: 4.5em;
+    width: 100vw;
+    background-color: #bbbbbb;
+    padding: 1em;
+    font-size: 0.6em;
+    color: rgb(255, 255, 255);
+    text-transform: uppercase;
+
+    a {
+        color: rgb(255, 255, 255);
+        text: {
+            align: center;         // => text-align
+            decoration: none;
+            //transform: lowercase;
+        }
+        //font-size: 0.8em;
+    }
+}
+
+.app-header {
+    background: {
+        color: #282c34;
+        image: url(../img/plants.jpg);
+        size: cover;
+        repeat: no-repeat;
+        position: center top;
+    }
+    min-height: 35vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.spl-welcome {
+    margin: {
+        left: 2em;
+        top: 5em;
+        right: 2em;
+    }
+    //width: 20em;
+    min-width: 16em;
+    max-width: 22em;
+    padding: 1em;
+    border-radius: 0em 2em 0em 2em;
+    background-color: rgba($color: #fff, $alpha: 1.0);
+    float: left;
+    line-height: 1.6em;
+}
+
+.spl-skillset-right {
+    margin: {
+        left: 2em;
+        top: 1.5em;
+        right: 2em;
+    }
+    min-width: 15em;
+    max-width: 40em;
+    padding: 1em 1em 1em 1.2em;
+    border-radius: 2em 0em 1em 0em;
+    background-color: rgba($color: #fff, $alpha: 1.0);
+    float: right;
+}
+
+.skillset-content-space {
+    margin: auto;
+    max-width: 64em;
+}
+
+#skillset {
+    background: {
+        color: rgb(255, 190, 70);
+        image: url(../img/white-paper-texture-by-kues1-freepik.jpg);
+        size: cover;
+        position: center top;
+    }
+    width: 100vw;
+    display: inline-block;
+}
+
+.skillset-section {
+    margin: {
+        left: 2em;
+        top: 1.5em;
+        right: 2em;
+        bottom: 2em;
+    }
+    float: left;
+}
+
+.skillset-article-intro {
+    margin: {
+        top: 0.25em;
+        right: 0.25em;
+        //bottom: 0.25em;
+        left: 0.25em;
+    }
+    padding: 1em 1.2em 0.6em 1em;
+    border-radius: 2em 0.5em 0.5em 0.5em;
+    background-color: rgba($color: #fff, $alpha: 1.0);
+    width: 17.25em;
+    min-width: 16em;
+    max-width: 21.5em;
+    float: left;
+    font: {
+        size: 0.9em;
+        //weight: 500;
+    }
+}
+
+.skillcategory {
+    text-align: right top;
+    float: right;
+    margin: {
+        top: -0.75em;
+        right: -0.6em;
+        left: -0.5em;
+    }
+}
+
+.skillset-aside-inline-r {
+    float: left;
+    margin: 0.5em;
+}
+
+.skillset-aside-l {
+    //margin: {
+    //    left: 2em;
+    //    top: 1.5em;
+    //}
+    min-width: 22.5em;
+    max-width: 22.5em;
+    padding: 1em 1em 1em 1em;
+    border-radius: 2em 0em 0em 2em;
+    border-right: {
+        color: rgb(0, 150, 0);
+        style: dashed;
+        width: 2px;
+    }
+    background-color: rgba($color: #fff, $alpha: 1.0);
+    float: left;
+}
+
+@media screen and (max-width: 500px) {
+    .skillset-aside-l {
+        //margin: {
+        //    left: 0;
+        //    top: 0;
+        //}
+        //min-width: 20em;
+        //max-width: 10em;
+        width: 100%;
+        padding: 1em 1em 1em 1em;
+        border-radius: 2em 2em 0em 0em;
+        border-right: none;
+        border-bottom: {
+            color: rgb(0, 150, 0);
+            style: dashed;
+            width: 2px;
+        }
+        background-color: rgba($color: #fff, $alpha: 1.0);
+        float: left;
+    }
+}
+
+.skillbox {
+    width: 5em;
+    height: 5em;
+    position: relative;
+    margin: {
+        top: 0.25em;
+        right: 0.25em;
+        left: 0.25em;
+        bottom: 0.25em;
+    }
+    padding: 1em 1em 1em 1em;
+    //border: {
+    //    color: #a7a7a7;
+    //    width: 1px;
+    //    style: solid;
+    //}
+    border-radius: 0.5em 0.5em 0.5em 0.5em;
+    background-color: rgba($color: #fff, $alpha: 1.0);
+    //display: inline-block;
+    text: {
+        align: center;
+        //transform: uppercase;
+    }
+    font: {
+        size: 0.8em;
+        //weight: 500;
+    }
+    float: left;
+}
+
+// * * * * *
+// Quote section
+// * * * * *
+#quote {
+    background: {
+        color: #282c34;
+        image: url(../img/starrysky.jpg);
+        size: cover;
+        //repeat: no-repeat;
+        position: center top;
+    }
+    width: 100vw;
+    display: inline-block;
+}
+
+.quote-content-space {
+    margin: auto;
+    max-width: 64em;
+}
+
+.quote-section {
+    margin: 2em;
+    float: right;
+    max-width: 32em;
+}
+
+.quote-box {
+    padding: 1em;
+    border-radius: 0em 1em 0em 1em;
+    background-color: rgba($color: #fff, $alpha: 1.0);
+    float: left;
+    font-size: 1em;
+    line-height: 1.4em;
+}
+
+code {
+    font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',monospace;
+}
+
+.code-header-lg {
+    font: {
+        size: 2em;
+        //family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',monospace;
+    }
+}
+
+.code-header {
+    font: {
+        size: 1.5em;
+        family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',monospace;
+    }
+}
+
+.code-header-sm {
+    font: {
+       size: 1em;
+       family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',monospace;
+    }
+}
+
+.align-r {
+    text-align: right;
+}
+
+.float-r {
+    float: right;
+    padding-right: 2em;
+}
+
+// specific stylesheet imports
+@import "navbar";
