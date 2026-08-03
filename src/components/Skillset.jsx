@@ -47,6 +47,7 @@ export default function Skillset() {
 
 
 // unused code for backup
+/*
 <article>
     <div id="skillset" className="spl-skillset-right align-r">
         <code className="code-header">Set&lt;Skill&gt;</code>
@@ -116,5 +117,5 @@ export default function Skillset() {
             and more!
     </div>
 </article>
-
+*/
 
