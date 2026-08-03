@@ -1,6 +1,7 @@
 # TODO
 
 - [x] Convert CRA to Vite. See https://react.dev/blog/2025/02/14/sunsetting-create-react-app / https://www.robinwieruch.de/vite-create-react-app/
+- [x] Fix vulnerabilies: React Router
 - [ ] Update SASS to modern CSS
 
 # Getting Started with Create React App
