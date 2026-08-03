@@ -24,3 +24,6 @@ yarn-error.log*
 
 # editors
 .idea
+
+# files
+package-lock.json
